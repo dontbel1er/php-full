@@ -1,0 +1,19 @@
+20-10-2026 05:59:16 - could not find driver in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:00:23 - could not find driver in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:00:23 - could not find driver in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:02:09 - could not find driver in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:04:43 - could not find driver in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:05:00 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:12:47 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\php-final\eshop\core\Eshop.class.php:7
+20-10-2026 06:37:20 - syntax error, unexpected token "?" in C:\php-final\eshop\app\admin\orders.php:51
+20-10-2026 06:37:42 - syntax error, unexpected token "?" in C:\php-final\eshop\app\admin\orders.php:51
+20-10-2026 06:37:54 - syntax error, unexpected token "?" in C:\php-final\eshop\app\admin\orders.php:51
+20-10-2026 06:38:15 - syntax error, unexpected token "?" in C:\php-final\eshop\app\admin\orders.php:51
+12-12-2026 10:46:07 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:46:11 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:46:55 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:47:06 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:47:11 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:47:49 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:48:56 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
+12-12-2026 10:49:01 - SQLSTATE[HY000] [2002] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение in C:\php-final\eshop\core\Eshop.class.php:7
